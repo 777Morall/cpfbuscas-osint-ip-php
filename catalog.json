@@ -1,0 +1,16 @@
+{
+  "osint_ipintel": {
+    "key": "osint_ipintel",
+    "module": "OSINT",
+    "label": "Inteligência de IP",
+    "method": "GET",
+    "path": "/api/v1/query/osint_ipintel",
+    "params": [
+      {
+        "name": "ip",
+        "label": "IP",
+        "required": true
+      }
+    ]
+  }
+}

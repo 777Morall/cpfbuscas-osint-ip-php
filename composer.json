@@ -1,0 +1,25 @@
+{
+  "name": "cpfbuscas-examples/cpfbuscas-osint-ip-php",
+  "type": "project",
+  "description": "Exemplo do módulo OSINT IP Intelligence em PHP: consulta pontual de IPv4 ou IPv6 público autorizado.",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "keywords": [
+    "php",
+    "cpfbuscas",
+    "api-rest",
+    "curl",
+    "exemplos-php",
+    "osint",
+    "ip-intelligence",
+    "ipv4",
+    "ipv6"
+  ]
+}
